@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="header" id="home">
+        <div class="navbar">
+            <nav>
+                <a href="" class="logo"><img src="images2/logo_size_invert.jpg" alt=""></a>
+                <ul id="sidemenu">
+                    <li><a href="#home" class="navlink active">Home</a></li>
+                    <li><a href="#about" class="navlink">About </a></li>
+                    <li><a href="#services" class="navlink">Services</a></li>
+                    <li><a href="#contact" class="navlink">Contact</a></li>
+                    <i class="fa-solid fa-xmark ham" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars ham" onclick="showmenu()"></i>
+            </nav>
+        </div>
+        <div class="brief-intro">
+            <p>WEB DEVELOPER</p>
+            <h1><span class="firstname">Hi, I'm muhamed </span><br><span class="lastname">sinan</span></h1>
+        </div>
+        <div class="btnDiv">
+            <a href="#contact" class="btnPre">Get in touch&nbsp;➡</a>
+        </div>
+    </div>
+    <section>
+        <div class="about" id="about">
+            <div class="row">
+                <div class="left">
+                    <img src="images2/anout1.jpg" alt="png">
+                </div>
+                <div class="right">
+                    <h1>About me</h1>
+                    <p class="aboutme">
+                        I'M <span class="about-span">SINAN</span>, AN ASPIRING <span class="about-span">MERN STACK
+                            DEVELOPER</span> PASSIONATE ABOUT BUILDING MODERN, RESPONSIVE ANDUSER-FRIENDLY WEB
+                        APPLICATIONS.WITH A FOUNDATION IN HTML, CSS AND JAVASCRIPT, I'M CURRENTLY LEARNING AND
+                        ENHANCING MY SKILLS IN REACT.JS, NODE.JS, EXPRESS.JS AND MONGODB. I ENJOY SOLVING PROBLEMS,
+                        LEARNING NEW TECHNOLOGIES, AND CONTINUOUSLY IMPROVING AS A SOFTWARE DEVELOPER.
+                    </p>
+
+                    <div class="about-lists">
+                        <p class="skills activeskills" id="skilldId" onclick="opentab(this,'content1')">SKILLS</p>
+                        <p class="skills" id="projectId" onclick="opentab(this,'content2')">PROJECTS</p>
+                        <p class="skills" id="educationId" onclick="opentab(this,'content3')">EDUCATION</p>
+                    </div>
+                    <div class="contents active-content" id="content1">
+                        <div class="box"><i class="fa-brands fa-html5 fa-brands1"></i></div>
+                        <div class="box"><i class="fa-brands fa-css3-alt fa-brands1"></i></div>
+                        <div class="box"><i class="fa-brands fa-js fa-brands1"></i><br></div>
+                        <div class="box"><i class="fa-brands fa-bootstrap fa-brands1"></i></div>
+
+                    </div>
+                    <div class="contents" id="content2">
+                        <h3 class="project2">Dubai Trip Assistant AI App <i
+                                class="fa-solid fa-arrow-up-right-from-square"></i></h3>
+                        <ul>
+                            <li>AI-powered Dubai travel assistant using Python, Streamlit, and OpenAI GPT <br>
+                                API with a chat interface for location, hotel, food, and event recommendations.</li>
+                        </ul>
+                        <a href="https://muhammed-sinan-200.github.io/MandiPedia/">
+                            <h3 class="project3">Restaurant Website <i
+                                    class="fa-solid fa-arrow-up-right-from-square "></i></h3>
+                        </a>
+                        <ul>
+                            <li>Simple responsive restaurant website built with HTML, CSS, and Bootstrap, featuring a
+                                clean UI.</li>
+                        </ul>
+                        <a href="">
+                            <h3 class="project4">Personal Portfolio <i
+                                    class="fa-solid fa-arrow-up-right-from-square "></i></h3>
+                        </a>
+                        <ul>
+                            <li>Personal Portfolio using HTML,CSS and JavaScript.</li>
+                        </ul>
+                    </div>
+                    <div class="contents" id="content3">
+                        <h3 class="education1" id="education">MERN STACK (present)</h3>
+                        <p><i>Techolas Technologies ,Calicut</i></p>
+                        <ul>
+                            <li>Training in building modern web applications using MongoDB, <br>Express.js, React.js,
+                                Node.js.
+                            </li>
+                        </ul>
+                        <h3 class="education2">BACHELOR OF COMMERCE (2022-2025)</h3>
+                        <p><i>University of Calicut</i></p>
+                        <ul>
+                            <li>Persued a degree in finance.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="services">
+        <div class="container">
+            <h1>Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Modern, clean, and visually appealing website layouts tailored to your needs.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-palette"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Designing user-friendly interfaces that focus on smooth navigation and experience.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-file-prescription"></i>
+                    <h2>Custom script</h2>
+                    <p>Adding interative features with JavaScript to make your site dynamic.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h2>Responsive Design</h2>
+                    <p>Building websites that look perfect on desktop, tablet, and mobile devices.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-bug"></i>
+                    <h2>Bug Fixing</h2>
+                    <p>Identifying and fixing errors in websites to ensure smooth performance</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-wrench"></i>
+                    <h2>Maintanance</h2>
+                    <p>Keeping your websites upto date, secure, and running smoothly with regular updates.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+
+                <div class="left-contact">
+                    <h1>Contact Me</h1>
+                    <p class="p">If you would like to discuss a project, collaboration, or have any inquiries, please
+                        feel free to contact me. I will respond at the earliest convenience.</p>
+                    <p><i class="fa-solid fa-envelope fa-solids"></i> mhdsinxn@gmail.com</p>
+                    <p><i class="fa-solid fa-phone fa-solids"></i> +91 9526095873</p>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/mhd-sinan404"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/muhammed-sinan-200"><i class="fa-brands fa-github"></i></a>
+                        <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href=""><i class="fa-brands fa-square-x-twitter"></i></a>
+                    </div>
+                    <a href="images/MUHAMMED-SINAN-RESUME.lnk" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="right-contact">
+                    <form id="formId">
+                        <input type="text" name="Name" placeholder="Your Name" id="Name"><span class="error"
+                            id="nameError"></span><br>
+                        <input type="email" name="email" placeholder="Your Email" id="Email"><span class="error"
+                            id="emailError"></span>
+                        <textarea name="Message" id="" placeholder="Your Message..." rows="4"></textarea>
+                        <input type="submit" class="sub-btn" id="submitButton">
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="copyright">
+            <p>&copy; 2025 sinan. All rights Reserved</p>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({
+                publicKey: "4aKwEsw6XNGFQnPMe",
+            });
+        })();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+
+</html>
