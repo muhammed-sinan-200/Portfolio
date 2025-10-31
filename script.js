@@ -60,6 +60,8 @@ document.getElementById("formId").addEventListener("submit", function (event) {
         document.getElementById("formId").reset();
     },function(error){
         alert("Oops! something went wrong")
+        console.log(error);
+        
     });
 });
 
